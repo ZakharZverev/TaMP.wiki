@@ -6,6 +6,4 @@ Welcome to the TaMP wiki!
 
 [Документация](https://github.com/ZakharZverev/TaMP/wiki/2.-Documentation)
 
-[Ход работы](https://github.com/)
-
-TBD
+[Ход работы](https://github.com/ZakharZverev/TaMP/wiki/3.-Work)
