@@ -4,7 +4,7 @@ Welcome to the TaMP wiki!
 
 [Участники](https://github.com/ZakharZverev/TaMP/wiki/1.-Team)
 
-[Документация](https://github.com/)
+[Документация](https://github.com/ZakharZverev/TaMP/wiki/2.-Documentation)
 
 [Ход работы](https://github.com/)
 
